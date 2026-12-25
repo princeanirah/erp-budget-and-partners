@@ -7,7 +7,7 @@ This is the money side of running Dynamics 365 Finance & Operations (F&O) and cu
 ## The day we decide on each contract
 
 <picture>
-  <source media="(max-width: 560px)" srcset="images/decision-days-phone.png">
+  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 900px)" srcset="images/decision-days-phone.png">
   <img src="images/decision-days.png" alt="Decision days in 2027: EDI January 15, forms February 12, licenses and the Microsoft partner April 16, bank files May 14, sales tax August 13, and invoices September 17.">
 </picture>
 
@@ -29,7 +29,7 @@ Contracts end at month-end, right when finance is closing the books, and most re
 ## What we stop paying for
 
 <picture>
-  <source media="(max-width: 560px)" srcset="images/what-we-stop-paying-phone.png">
+  <source media="(max-width: 560px), (min-width: 768px) and (max-width: 900px)" srcset="images/what-we-stop-paying-phone.png">
   <img src="images/what-we-stop-paying.png" alt="$25,560 from 18 licenses nobody uses, $23,040 from 12 people on too big a license, and $12,000 from a better EDI contract. Together, $60,600 a year.">
 </picture>
 
