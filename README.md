@@ -4,6 +4,8 @@ What does it cost to run an ERP, and who decides on each contract before it rene
 
 This is the money side of running Dynamics 365 Finance & Operations (F&O) and customer engagement (CE).
 
+Larkmoor Kitchen Co. makes pots and pans, packs them, and ships them to big retailers.
+
 ## The day we decide on each contract
 
 <picture>
